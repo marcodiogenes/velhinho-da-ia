@@ -1,0 +1,24 @@
+name: Abrir pacote
+# Ao enviar pacote.zip pelo site, este processo abre os arquivos no lugar certo e apaga o pacote.
+on:
+  push:
+    branches: [main]
+    paths: [pacote.zip]
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+jobs:
+  abrir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -oq pacote.zip -x '.github/*' 'conteudo/publicados.json'
+          rm pacote.zip
+          git config user.name "velhinho-bot"
+          git config user.email "velhinho-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Atualiza arquivos do projeto"
+          git push
