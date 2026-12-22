@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680" role="img" aria-label="Velhinho da IA: retrato desenhado">
+<g fill="#fff" stroke="#fff" stroke-width="22" stroke-linejoin="round"><path d="M50 690c0-130 62-196 172-222l98 60 98-60c110 26 172 92 172 222z"/><path d="M222 418c-22 14-34 34-38 60l62 118 74-26c-44-40-82-90-98-152z"/><path d="M420 412c26 14 40 36 44 66l-66 118-78-26c46-40 84-92 100-158z"/><path d="M176 250C166 120 230 40 335 40c110 0 160 80 146 210 26 4 28 74-8 84-10 90-70 150-150 150S186 424 174 334c-34-10-30-78 2-84z"/></g>
+<path d="M50 690c0-130 62-196 172-222l98 60 98-60c110 26 172 92 172 222z" fill="#1F3FD6"/><path d="M425 470c108 28 165 92 165 220H470c12-90-5-160-45-220z" fill="#1732AD"/>
+<path d="M232 400h180v70l-90 104-90-104z" fill="#D98F72"/>
+<ellipse cx="172" cy="292" rx="24" ry="40" fill="#E08F74"/><ellipse cx="478" cy="292" rx="24" ry="40" fill="#D07F64"/>
+<path d="M182 210c0-165 286-165 286 0v110c0 96-60 156-143 156S182 416 182 320z" fill="#F0B496"/>
+<path d="M425 150c28 14 43 36 43 60v110c0 80-42 134-102 150 50-90 70-200 59-320z" fill="#DE9A7C" opacity=".6"/>
+<path d="M178 300c22 20 30 62 58 74 30-28 52-34 88-34s62 6 92 34c26-14 34-54 56-74 12 126-52 188-147 188S166 426 178 300z" fill="#ECE9E6"/>
+<path d="M472 300c12 126-52 188-147 188 62-32 92-74 96-118 24-14 32-50 51-70z" fill="#CFCAC6"/>
+<path d="M262 388c22 50 104 50 126 0-40 8-86 8-126 0z" fill="#7A1C14"/><path d="M272 391c36 7 70 7 106 0-4 10-10 14-16 16-26 5-50 5-74 0-6-3-12-8-16-16z" fill="#fff"/>
+<path d="M325 350c-30-16-70-4-88 36 34 10 62 6 88-4 26 10 54 14 88 4-18-40-58-52-88-36z" fill="#A8A19C"/>
+<path d="M298 336c-14 30 68 30 54 0l-12-66h-28z" fill="#E59B7E"/>
+<ellipse cx="218" cy="330" rx="24" ry="14" fill="#E88F76" opacity=".55"/><ellipse cx="430" cy="330" rx="24" ry="14" fill="#D97C62" opacity=".55"/>
+<g fill="#fff"><ellipse cx="250" cy="264" rx="29" ry="21"/><ellipse cx="398" cy="264" rx="29" ry="21"/></g><g fill="#6F8791"><circle cx="253" cy="263" r="16"/><circle cx="395" cy="263" r="16"/></g><g fill="#1C1512"><circle cx="253" cy="263" r="8"/><circle cx="395" cy="263" r="8"/></g><g fill="#fff"><circle cx="258" cy="257" r="4.5"/><circle cx="400" cy="257" r="4.5"/></g>
+<path d="M219 258c14-22 48-22 62 0M367 258c14-22 48-22 62 0" fill="none" stroke="#A9634B" stroke-width="6" stroke-linecap="round"/>
+<path d="M208 292c-8 4-14 8-18 14M440 292c8 4 14 8 18 14M268 166c36-8 76-8 112 0" fill="none" stroke="#D08A6E" stroke-width="5" stroke-linecap="round"/>
+<path d="M208 220c20-20 52-22 80-8M362 212c26-14 58-12 78 8" fill="none" stroke="#4B423E" stroke-width="15" stroke-linecap="round"/>
+<path d="M172 284C158 130 220 42 335 42c112 0 160 92 142 242-14-22-18-52-20-84-6-30-14-50-34-66-60 14-110 6-150-8-22 26-58 34-70 62-6 32-10 74-31 96z" fill="#8C8580"/>
+<path d="M273 126c-14 20-50 26-62 46 0-50 40-96 100-104-22 16-34 34-38 58z" fill="#4B423E"/><path d="M400 58c60 26 90 100 77 226-14-22-18-52-20-84-6-30-14-50-34-66 0-30-6-54-23-76z" fill="#6E6762"/><path d="M300 100c40 14 84 14 118 0M322 72c30 8 56 10 80 4" fill="none" stroke="#B9B2AD" stroke-width="6" stroke-linecap="round"/>
+
+<path d="M222 418c-22 14-34 34-38 60l62 118 74-26c-44-40-82-90-98-152z" fill="#2B50F0"/><path d="M420 412c26 14 40 36 44 66l-66 118-78-26c46-40 84-92 100-158z" fill="#2B50F0"/><path d="M320 570v120" stroke="#1732AD" stroke-width="7"/><circle cx="335" cy="612" r="7" fill="#fff"/><circle cx="335" cy="656" r="7" fill="#fff"/></svg>
