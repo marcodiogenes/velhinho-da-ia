@@ -1,0 +1,32 @@
+name: Publicar no Instagram
+on:
+  schedule:
+    - cron: '17 21 * * *' # todo dia, 18h17 em Brasília (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node automacao/publicar.mjs --publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_ID: ${{ secrets.IG_ID }}
+          MIDIA_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/midia
+      - name: Anotar o que foi publicado
+        run: |
+          git add conteudo/publicados.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "velhinho-bot"
+          git config user.email "velhinho-bot@users.noreply.github.com"
+          git commit -m "Registra post publicado"
+          git pull --rebase
+          git push
